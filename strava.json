@@ -5,5 +5,5 @@
   "color": "#FC4C02",
   "debug_raw_stats": {"message":"Forbidden","errors":[{"resource":"Application","field":"Status","code":"Inactive"}]},
   "debug_distance_extracted": "null",
-  "debug_access_token": "7c9791e77ff52cb75615..."
+  "debug_access_token": "b5d5bf13d7b0d8ffc867..."
 }
